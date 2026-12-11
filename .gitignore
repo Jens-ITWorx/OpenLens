@@ -1,0 +1,43 @@
+# Dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Local AI tooling and editor state
+.dyad/
+.codex/
+.claude/
+.agents/
+.cursor/
+CLAUDE.md
+AGENTS.md
+AI_RULES.md
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.vs/
+.DS_Store
+Thumbs.db
+*.sw?
